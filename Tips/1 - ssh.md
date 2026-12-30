@@ -16,6 +16,7 @@ sudo -i
 find /private/var/containers/Bundle/Application/ -name "*.app"
 ```
 
+
 - You can download the bundle application directory
 
 ```ruby
